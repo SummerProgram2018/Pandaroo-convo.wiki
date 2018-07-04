@@ -24,6 +24,9 @@
 
 ## User Stories
 
+|Description|
+|Requirements|
+
 ## Other / Non-functioanl Requirements
 ### Environmental Requirements
 ### Hardware Requirements
