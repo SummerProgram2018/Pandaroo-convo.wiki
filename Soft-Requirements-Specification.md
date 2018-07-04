@@ -24,8 +24,9 @@
 
 ## User Stories
 
-|---|
+
 |Description|
+|---|
 |Requirements|
 
 ## Other / Non-functioanl Requirements
