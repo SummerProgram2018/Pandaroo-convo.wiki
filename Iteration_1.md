@@ -12,6 +12,7 @@
 ## Iteration Goals
 
 ## Team Roles
+Team roles were allocated according to individuals areas of expertise and interest. Refer to the [Team section](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Team) for further details regarding the allocation of team roles.
 
 ## Task Management
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
