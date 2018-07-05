@@ -86,15 +86,29 @@ Requirements:
 * The user should be able to view and quantify their participation in the discussion
 * The next options for the user to complete should clearly be available
 
-Story _, Ranking: 
+**Story _, Ranking:** 
 
 Description:
  As a focus group participant I should be able to complete initial and post-completion surveys to allow me to express how my views have changed over the course of the discussion.
 
 Requirements: 
-* 
+* The user should be able to complete both multiple choice, likert scale and short answer questions
+* The questions posed in the initial and post-completion surveys may be different
 
 ### General User
+**Story _, Ranking:** 
+
+Description:
+As a general user I should be able to participate in a user tutorial, to help me to understand how to use the product.
+
+Requirements: 
+* Common problems that users encounter should be highlighted
+* The tutorial should automatically be conducted when a user first uses the product
+* A user should have the option to revisit the tutorial whenever they choose to do so
+
+
+
+**Story _, Ranking:** 
 
 Description:
 As a general user I should be able to know when an error has occurred, so that I can receive help regarding my problem and continue using the product.
