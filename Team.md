@@ -6,7 +6,7 @@
   
 ## Client
 
-Our clients are prospective companies who want to create focus groups to collect user
+Our clients are prospective companies who want to create focus groups to collect feedback on ideas 
 
 
 ### Other stakeholders in the project
