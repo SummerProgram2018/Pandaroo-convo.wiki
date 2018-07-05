@@ -65,15 +65,34 @@ Requirements:
 * Users should be notified (such as through an alarm) when a group has been found
 * Users should be able to exit and stop waiting for a group
 
-** Story _, Ranking: **
+**Story _, Ranking:**
 
 Description:
- As a focus group participant I should be able to participate in a focus group by 
+ As a focus group participant I should be able to participate in a focus group by discussing topics with others, to learn of others opinions of a product and fully explain my ideas regarding the product.
+
+Requirements: 
+* Users should be able to post messages
+* The discussion groups should be of a limited size, but consist of more than one user
+* Messages posted by users should be able to be viewed by all discussion group members
+* A time limit for discussion should be present, limiting the time required for the user to participate, with the user being aware of how much time is remaining
+* The topic which the users are discussing should be available throughout the discussion process, in addition to the user's previous responses to initial survey questions
+
+Story _, Ranking: 
+
+Description:
+ As a focus group participant I should be able to know when I have finished participating in a focus group, to know when I can participate in other activities and to find out how much of a contribution I have made.
+
+Requirements: 
+* The user should be able to view and quantify their participation in the discussion
+* The next options for the user to complete should clearly be available
+
+Story _, Ranking: 
+
+Description:
+ As a focus group participant I should be able to complete initial and post-completion surveys to allow me to express how my views have changed over the course of the discussion.
 
 Requirements: 
 * 
-
-** Story _, Ranking: **
 
 ### General User
 
