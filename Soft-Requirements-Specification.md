@@ -24,7 +24,7 @@
 
 ## User Stories
 
-### Focus group participant user stories
+### Focus Group Participant
 
 **Story _, Ranking:**
 
@@ -75,7 +75,7 @@ Requirements:
 
 ** Story _, Ranking: **
 
-### General User User Stories
+### General User
 
 Description:
 As a general user I should be able to know when an error has occurred, so that I can receive help regarding my problem and continue using the product.
