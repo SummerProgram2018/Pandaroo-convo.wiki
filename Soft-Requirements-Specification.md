@@ -55,6 +55,33 @@ Description:
 Requirements: 
 * 
 
+Story _, Ranking: 
+
+Description:
+ As a focus group participant I should be able to know when other members for a discussion group have been found, to allow for me to be aware of how long I need to wait.
+
+Requirements: 
+* Users should be aware of how long they have been waiting, or an estimate of how much longer they need to wait
+* Users should be notified (such as through an alarm) when a group has been found
+* Users should be able to exit and stop waiting for a group
+
+Story _, Ranking: 
+
+Description:
+ As a focus group participant I should be able to participate in a focus group by 
+
+Requirements: 
+* 
+
+Story _, Ranking: 
+
+Description:
+As a general user I should be able to know when an error has occurred, so that I can receive help regarding my problem and continue using the product.
+
+Requirements: 
+* The problems that occurred should be clearly communicated without the use of technical language
+* The user should have an option to refer to help, either to specific documentation or to submit a problem for the development team to resolve
+
 ## Other / Non-functional Requirements
 ### Environmental Requirements
 ### Hardware Requirements
