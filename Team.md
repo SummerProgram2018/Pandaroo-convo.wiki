@@ -6,6 +6,9 @@
   
 ## Client
 
+Our clients are prospective companies who want to create focus groups to collect user
+
+
 ### Other stakeholders in the project
 
 - Course team
