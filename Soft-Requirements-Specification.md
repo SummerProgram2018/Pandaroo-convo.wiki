@@ -47,7 +47,7 @@ Requirements:
 * Only focus groups that the user can participate in (ie: groups which have not been closed or that the user has not previously participated in) should be available
 
 
-** Story _, Ranking: **
+**Story _, Ranking:**
 
 Description:
  As a focus group participant I should be able to participate in a focus group of my choice, to be able to provide feedback for companies and receive incentives.
@@ -55,7 +55,7 @@ Description:
 Requirements: 
 * 
 
-** Story _, Ranking: **
+**Story _, Ranking:**
 
 Description:
  As a focus group participant I should be able to know when other members for a discussion group have been found, to allow for me to be aware of how long I need to wait.
