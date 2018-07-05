@@ -26,7 +26,7 @@
 
 ### Focus group participant user stories
 
-**Story _, Ranking: **
+**Story _, Ranking:**
 
 Description:
  As a focus group participant I want to be able to view the amount I have earned in a focus group, to know how much money I have made. 
@@ -36,7 +36,7 @@ Requirements:
 * This option should be available regardless of whether the user participated in the entire focus group process (for instance, in the case where a group could not be found)
 
 
-** Story _, Ranking: **
+**Story _, Ranking:**
 
 Description:
  As a focus group participant I should be able to view the details of the focus groups I am participating in before I join them to know the full details of what I will be completing.
