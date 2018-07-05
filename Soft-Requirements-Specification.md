@@ -78,7 +78,7 @@ Requirements:
 * A time limit for discussion should be present, limiting the time required for the user to participate, with the user being aware of how much time is remaining
 * The topic which the users are discussing should be available throughout the discussion process, in addition to the user's previous responses to initial survey questions
 
-Story _, Ranking: 
+**Story _, Ranking:** 
 
 Description:
  As a focus group participant I should be able to know when I have finished participating in a focus group, to know when I can participate in other activities and to find out how much of a contribution I have made.
