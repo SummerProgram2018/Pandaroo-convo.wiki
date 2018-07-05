@@ -53,7 +53,8 @@ Description:
  As a focus group participant I should be able to participate in a focus group of my choice, to be able to provide feedback for companies and receive incentives.
 
 Requirements: 
-* 
+* A user should be able to select and begin to participate in a focus group of their choice
+* This option should be easily accessible, and the user should be able to withdraw from the focus group at any point in time
 
 **Story _, Ranking:**
 
