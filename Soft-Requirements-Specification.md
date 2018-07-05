@@ -33,7 +33,7 @@ Description:
 
 Requirements: 
 * The user be able to see both the amount of money earned in a since focus group, and their total balance
-* This option should be available regardless of whether the user participated in a focus group (for instance, in the case where a group could not be found)
+* This option should be available regardless of whether the user participated in the entire focus group process (for instance, in the case where a group could not be found)
 
 
 Story _, Ranking: 
