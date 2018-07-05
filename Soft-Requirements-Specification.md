@@ -29,6 +29,15 @@
 **Story _, Ranking:**
 
 Description:
+ As a focus group participant I should be able to add and change details regarding personal information and demographics, to be able to participate in focus groups that are relevant to me.
+
+Requirements: 
+* The user be able add their own demographic information when they first use the application
+* The user should have the option to alter personal information at any point in time
+
+**Story _, Ranking:**
+
+Description:
  As a focus group participant I want to be able to view the amount I have earned in a focus group, to know how much money I have made. 
 
 Requirements: 
