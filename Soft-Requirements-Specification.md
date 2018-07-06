@@ -40,13 +40,10 @@ The
 
 ## Use cases
 ### Actor & Stakeholder Table
-
+| assda | ssdad |
+| asdas | adsd |
 ### Main Use-case Diagram
 [![Untitled_Diagram_2.png](https://s22.postimg.cc/pvm4ku6r5/Untitled_Diagram_2.png)](https://postimg.cc/image/7st1tmawd/)
-### UC1
-
-### UC2
-
 ## User Stories
 
 ### Focus Group Participant
