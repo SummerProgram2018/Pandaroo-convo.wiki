@@ -149,10 +149,14 @@ Requirements:
 ### Environmental Requirements
 The form of the final solution will utilise an Infrastructure as a Service platform such as AWS for the implementation of the database and servers, meaning that environmental requirements are mostly out of scope. However, it is expected that any long maintained server infrastructure that is involved in realising the solution be housed according to local laws and best practice standards.
 ### Hardware Requirements
-The hardware requirements can be divided into two main categories: the participant client and the company client.
+The hardware requirements can be divided into three main categories: the participant client, the company client and shared services.
 #### Participant Client
+- Minimum 1GB of RAM
 
 #### Company Client
+- 
+#### Shared Services
+- Multiple AWS instances serving customer data and running live chatrooms
 ### Additional Requirements
 Where requirements are unclear, it may be necessary to make decisions arbitrarily. It is expected that any decision made that affects the project observes and adheres to the ACS Code of Ethics and the China Telecom Corporation Limited Code of Ethics http://www.chinatelecom-h.com/en/cg/pdf/yuangong.pdf
 
