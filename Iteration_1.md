@@ -28,7 +28,7 @@ Team roles were allocated according to individuals areas of expertise and intere
 #### Screen shots
 
 ## Documentation
-Relevant docs. diagrams
+View the [Soft Design Specifications](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Soft-Design-Specifications) and the [Software Requirements Specification]( https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Soft-Requirements-Specification) and the [Project Inception](https://github.com/SummerProgram2018/Pandaroo-convo/wiki/Project-inception) for full details of our design documentation.
 
 ## Meeting Summaries
 
