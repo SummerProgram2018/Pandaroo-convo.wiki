@@ -4,6 +4,8 @@
 
 ### Main Product Features & Capabilities
 
+[[images/diagram.jpg]]
+
 ## Related Documentation
 - [Risk Management](Project-inception#risk-management)
 - [[user manual]]
