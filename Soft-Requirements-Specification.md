@@ -40,9 +40,10 @@ The
 
 ## Use cases
 ### Actor & Stakeholder Table
-| assda | ssdad |
+| Actor | Description |
 |---|---|
-| asdas | adsd |
+| Focus Group Member | Participates in focus groups to receive e-commerce coupons/savings |
+| Company Administrator | Builds surveys/sessions and receives insights based on focus group discussions |
 ### Main Use-case Diagram
 [![Untitled_Diagram_2.png](https://s22.postimg.cc/pvm4ku6r5/Untitled_Diagram_2.png)](https://postimg.cc/image/7st1tmawd/)
 ## User Stories
