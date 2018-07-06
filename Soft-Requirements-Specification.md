@@ -12,10 +12,17 @@
 To design a system to enable companies developing or retailing products to gain feedback regarding questions of their choice through focus groups. Focus group participants are chosen based on demographic information, to address a company's target audience and receive compensation in turn for completing surveys and participating in a focus group discussion with other individuals.
 
 ### Scope
+Due to the limited development time provided, not all proposed features will be able to be implemented in their entirety. As a result of these limitations, the scope for this project has been limited, and a number of potential future features have been deemed to be out of scope. A table is provided below for functionality that is in scope and out of scope.
 
 |In scope| Out of scope |
-| --- | ---|
-|h|h| 
+|---|---|
+| Allowing focus group users to create an account and include their own demographic data | Integrating this with WeChat or Facebook to remove the requirement for users to make their own account |
+| Enabling focus group users to participate in a focus group discussion | Allowing for users to complete the focus group discussion as a WeChat chat or through Facebook Messenger |
+| Creating a system to allow users to receive some method of compensation | Allowing users to use or withdraw the money they have earned from the system|
+| Creating a website for companies to create and view results from focus groups | Providing data analytics tools and additional suggestions for future focus groups |
+| Creating a prototype in English | Modifying the system to provide support for Chinese language speakers|
+
+
 
 ### Glossary
 Compensation:
