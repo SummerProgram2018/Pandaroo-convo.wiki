@@ -29,7 +29,15 @@
 
 ### Wireframes
 
-#### Business-side Wireframes
+### Focus group participant Wireframes
+
+[[images/mmexport1530854160487.jpg]]
+[[images/mmexport1530854171084.jpg]]
+[[images/mmexport1530854203700.jpg]]
+[[images/mmexport1530854209446.jpg]]
+
+
+#### Business Wireframes
  
 [[images/mmexport1530841792634.jpg]]
 
