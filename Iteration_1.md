@@ -32,6 +32,19 @@ Relevant docs. diagrams
 
 ## Meeting Summaries
 
+Meeting 1: 27/06/18
+Meeting 2: 28/06/18
+Meeting 3: 29/06/18
+Meeting 4: 02/07/18
+Meeting 5: 03/07/18
+Meeting 6: 04/07/18
+Meeting 7: 05/07/18
+
+**Meeting 8: 06/07/18**
+
+Meeting Summary: Due to the weekly assessment occurring on the afternoon of 06/07/18, a focus was placed on completion a draft of the documentation and to work towards completing important features of the android application. To address these requirements 
+
+
 ## Retrospective
 (yet to be conducted)
 
