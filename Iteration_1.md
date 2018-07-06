@@ -32,13 +32,13 @@ View the [Soft Design Specifications](https://github.com/SummerProgram2018/Panda
 
 ## Meeting Summaries
 
-Meeting 1: 27/06/18
+**Meeting 1: 27/06/18**
 
-Meeting Summary: 
+Meeting Summary: During the first meeting our team chose an industry in which to base our application and investigated the development trends, typical enterprise, business model and doubts within the industry. Due to Tinkle's expertise in E-Commerce, the group completed a mind-map highlighting the things, people, behaviours, players and others within E-Commerce.
 
-Meeting 2: 28/06/18
+**Meeting 2: 28/06/18**
 
-Meeting Summary:
+Meeting Summary: During this meeting, our team extended our knowledge of mind-maps to investigate innovation and what it results from. A discussion was also held regarding Tinkle's idea for the project - a food delivery application. 
 
 **Meeting 3: 29/06/18**
 
@@ -48,17 +48,17 @@ Taking into consideration the content related to the 6 thinking hats and the dec
 
 In order to gain a greater understanding of the user requirements, user personas and empathy diagrams were created. The user personas enabled the team to gain a greater understanding of the potential motivations of both businesses seeking focus groups and the focus group participants completing activities using the system. Creating an empathy diagram expanded these views and highlighted common points across both the participants and companies of improving products and their interest in the same topics.
 
-Meeting 5: 03/07/18
+**Meeting 5: 03/07/18**
 
-
+During this meeting a decision was also made to developed the focus group participant system using REACT, and team members with previous experience were tasked to start development of the application for the meeting the following day. 
 
 **Meeting 6: 04/07/18**
 
-Meeting Summary:
+In this team meeting, the group begun the formal development of the application. However, due to other team member's lack of experience with REACT, a decision was made to instead develop the focus group participant system using Android Studio - as all team members with programming experience had experience with this language. Work on the documentation also commenced with the formalisation of the user stories from the previously created empathy maps and user personas.
 
 **Meeting 7: 05/07/18**
 
-However, due to other team member's lack of experience with REACT, a decision was made to instead develop the focus group participant system using Android Studio - as all team members with programming experience had experience with this language. 
+
 
 **Meeting 8: 06/07/18**
 
