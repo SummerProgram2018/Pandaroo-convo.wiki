@@ -46,6 +46,7 @@ In order to gain a greater understanding of the user requirements, user personas
 
 **Meeting 5: 03/07/18**
 
+In this meeting the key functionality of our project was discussed. In particular to-be scenarios were created, and categorised using a feedback capture grid to determine the most important and feasible features for development.
 During this meeting a decision was also made to developed the focus group participant system using REACT, and team members with previous experience were tasked to start development of the application for the meeting the following day. 
 
 **Meeting 6: 04/07/18**
@@ -54,14 +55,14 @@ In this team meeting, the group begun the formal development of the application.
 
 **Meeting 7: 05/07/18**
 
-
+In this team meeting, a general focus was placed on developing the application using Android Studio. This included installing new software for team members who had not previously used Android Studio, in addition to beginning the creation of the application. Documentation also progressed, with the user stories being completed and the team roles being updated.
 
 **Meeting 8: 06/07/18**
 
 Due to the weekly assessment occurring on the afternoon of 06/07/18, a focus was placed on completion a draft of the documentation and to work towards completing important features of the android application. To address these requirements, each of the documentation sections were allocated for team members to complete while Jack C continued developing the android application. Due to these time constraints, development of the web application was deferred to the next design iteration.
 
 ## Retrospective
-(yet to be conducted)
+(yet to be documented)
 
 ### Process, Methods & Tools
 
