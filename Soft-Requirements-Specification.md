@@ -31,12 +31,6 @@ Focus group: A focus group is a small, but demographically diverse group of peop
 
 Focus group participant: A member of the general public who has elected to participate in a chosen focus group. 
 
-Focus group session: A 
-
-### Overview
-
-To achieve this, two separate applications will be created. 
-The 
 
 ## Use cases
 ### Actor & Stakeholder Table
