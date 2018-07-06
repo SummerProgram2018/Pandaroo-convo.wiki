@@ -46,7 +46,7 @@ Meeting Summary: Taking into consideration the content related to the 6 thinking
 
 **Meeting 4: 02/07/18**
 
-Meeting Summary:
+Meeting Summary: In order to gain a greater understanding of the user requirements, user personas and empathy diagrams were created. The user personas enabled the team to gain a greater understanding of the potential motivations of both businesses seeking focus groups and the focus group participants completing activities using the system. Creating an empathy diagram expanded these views and highlighted common points across both the participants and companies of improving products and their interest in the same topics.
 
 Meeting 5: 03/07/18
 
