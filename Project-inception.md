@@ -22,6 +22,10 @@ We use a hybrid of waterfall and Scrum processes due to the very limited time of
 | 1 | Competitors | High | Work first on new feature |
 | 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
 | 3 | New Team | Low | Diversity will help us overcome problems |
+| 4 | Lack and/or diversity of skill | Medium | Tailor our platform stack and design to current skills and aim for minimal learning time or frameworks with low learning curves | 
+| 5 |Insufficient or invalid market research |medium| Quick MVP release and initial feedback cycles|
+| 6 |Platform is not worth valuable at cost |Medium|Pivot.|
+
 
 ## Development
 
