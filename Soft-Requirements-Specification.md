@@ -173,5 +173,7 @@ You will enhance your own professional development, and that of your staff.
 You will enhance the integrity of the ACS and the respect of its members for each
 other.
 ## User Interface Prototype
+See the Soft Design Specification section for further wireframe prototype details. ProtoIO prototype providing a more comprehensive prototype of the system will be presented in the next design iteration.
+
 
 ## Requirements Table (optional)
