@@ -42,7 +42,7 @@ The
 ### Actor & Stakeholder Table
 
 ### Main Use-case Diagram
-[![Untitled_Diagram_2.png](https://s22.postimg.cc/wlxjwznjl/Untitled_Diagram_2.png)](https://postimg.cc/image/6dmf7m3fx/)
+[![Untitled_Diagram_2.png](https://s22.postimg.cc/pvm4ku6r5/Untitled_Diagram_2.png)](https://postimg.cc/image/7st1tmawd/)
 ### UC1
 
 ### UC2
