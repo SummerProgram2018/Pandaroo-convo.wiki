@@ -33,17 +33,36 @@ Relevant docs. diagrams
 ## Meeting Summaries
 
 Meeting 1: 27/06/18
+
+Meeting Summary: 
+
 Meeting 2: 28/06/18
-Meeting 3: 29/06/18
-Meeting 4: 02/07/18
+
+Meeting Summary:
+
+**Meeting 3: 29/06/18**
+
+Meeting Summary: Taking into consideration the content related to the 6 thinking hats and the decision making process, the team selected an ideas for development. This was achieved through the brain storming of over 30 ideas from across the team, with the best 4 ideas being chosen for evaluation. From this, each project was evaluated based on its strengths and weaknesses with the best project being chosen by a team vote. The four selected ideas were a VR second hand clothing application, online guides for product purchasing, a focus group application and a recipe delivery system. From the 6 hats evaluation process, the focus group application was voted by the team as the best project for development.
+
+**Meeting 4: 02/07/18**
+
+Meeting Summary:
+
 Meeting 5: 03/07/18
-Meeting 6: 04/07/18
-Meeting 7: 05/07/18
+
+Meeting Summary:
+
+**Meeting 6: 04/07/18**
+
+Meeting Summary:
+
+**Meeting 7: 05/07/18**
+
+Meeting Summary: However, due to other team member's lack of experience with REACT, a decision was made to instead develop the focus group participant system using Android Studio - as all team members with programming experience had experience with this language. 
 
 **Meeting 8: 06/07/18**
 
-Meeting Summary: Due to the weekly assessment occurring on the afternoon of 06/07/18, a focus was placed on completion a draft of the documentation and to work towards completing important features of the android application. To address these requirements 
-
+Meeting Summary: Due to the weekly assessment occurring on the afternoon of 06/07/18, a focus was placed on completion a draft of the documentation and to work towards completing important features of the android application. To address these requirements, each of the documentation sections were allocated for team members to complete while Jack C continued developing the android application. Due to these time constraints, development of the web application was deferred to the next design iteration.
 
 ## Retrospective
 (yet to be conducted)
