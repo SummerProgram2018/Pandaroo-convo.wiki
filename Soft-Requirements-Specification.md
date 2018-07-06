@@ -9,8 +9,19 @@
 
 ## Introduction
 ### Goal
+To design a system to enable companies developing or retailing products to gain feedback regarding questions of their choice through focus groups. Focus group participants are chosen based on demographic information, to address a company's target audience and receive compensation in turn for completing surveys and participating in a focus group discussion with other individuals.
+
 ### Scope
+
+|In scope| Out of scope |
+| --- | ---|
+|h|h| 
+
 ### Glossary
+Compensation:
+Focus group:
+Focus group participant:
+
 ### Overview
 
 ## Use cases
