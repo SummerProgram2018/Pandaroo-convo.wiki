@@ -147,7 +147,7 @@ Requirements:
 
 ## Other / Non-functional Requirements
 ### Environmental Requirements
-The form of the final solution will utilise an Infrastructure as a Service platform such as AWS for the implementation of the database and servers, meaning that environmental requirements are mostly out of scope. It is however expected that any long maintained server infrastructure that is involved in realising the solution be housed according to local laws and best practice standards.
+The form of the final solution will utilise an Infrastructure as a Service platform such as AWS for the implementation of the database and servers, meaning that environmental requirements are mostly out of scope. However, it is expected that any long maintained server infrastructure that is involved in realising the solution be housed according to local laws and best practice standards.
 ### Hardware Requirements
 The hardware requirements can be divided into two main categories: the participant client and the company client.
 #### Participant Client
