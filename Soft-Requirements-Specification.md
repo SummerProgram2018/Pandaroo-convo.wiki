@@ -25,11 +25,18 @@ Due to the limited development time provided, not all proposed features will be 
 
 
 ### Glossary
-Compensation:
-Focus group:
-Focus group participant:
+Compensation: This is a form of reward given to focus group participants once they participate in a focus group. It is typically in the form of money, but can be expanded to include gift cards, discounts or special offers. 
+
+Focus group: A focus group is a small, but demographically diverse group of people and whose reactions are studied especially in market research or political analysis in guided or open discussions about a new product or something else to determine the reactions that can be expected from a larger population.
+
+Focus group participant: A member of the general public who has elected to participate in a chosen focus group. 
+
+Focus group session: A 
 
 ### Overview
+
+To achieve this, two separate applications will be created. 
+The 
 
 ## Use cases
 ### Actor & Stakeholder Table
