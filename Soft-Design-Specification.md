@@ -29,7 +29,7 @@
 
 ### Wireframes
 
-[[images/mmexport1530841792634]]
+[[images/mmexport1530841792634.jpg]]
 
 #### Business-side Wireframes
  
