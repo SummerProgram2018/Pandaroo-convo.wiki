@@ -1,4 +1,4 @@
-# Iteration 1
+# Iteration 2
 ### Content
 * [Iteration Goals](#Iteration-Goals)
 * [Team Roles](#Team-Roles)
