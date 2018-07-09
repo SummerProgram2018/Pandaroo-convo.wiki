@@ -14,6 +14,8 @@ Welcome to the User Manual for Pandaroo's Convo. This document is split into two
 
 ### 3.0 Participating in a focus group
 #### 3.1 Initial Survey
+Before discussion can begin, users must complete an 
+
 #### 3.2 Focus Group Discussion
 #### 3.3 Post-completion Survey
 
