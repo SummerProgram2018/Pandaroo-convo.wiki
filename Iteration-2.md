@@ -31,7 +31,7 @@ View the [Soft Design Specifications](https://github.com/SummerProgram2018/Panda
 
 **Meeting 9: 09/07/18**
 
-Meeting Summary 
+Meeting Summary: After the successful team presentation on the previous Friday, our team decided to shift our focus from the completion of documentation to the implementation of our system. During this meeting it was decided that we should development of the company website in REACT, with the remaining team members continuing the development of the focus group system in Android. 
 
 ## Retrospective
 (yet to be conducted)
