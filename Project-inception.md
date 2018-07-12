@@ -27,6 +27,7 @@ We use a hybrid of waterfall and Scrum processes due to the very limited time of
 | 6 |Platform is not worth valuable at cost |Medium|Pivot.|
 
 Technical Challenges
+
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
 | 1 | Very short development time | High | To work on key features, with a focus to complete additional features if there is enough time |
