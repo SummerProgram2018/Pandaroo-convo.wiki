@@ -26,6 +26,15 @@ We use a hybrid of waterfall and Scrum processes due to the very limited time of
 | 5 |Insufficient or invalid market research |medium| Quick MVP release and initial feedback cycles|
 | 6 |Platform is not worth valuable at cost |Medium|Pivot.|
 
+Technical Challenges
+|   | Risk | Severity | Response |
+|---|------|----------|----------|
+| 1 | Very short development time | High | To work on key features, with a focus to complete additional features if there is enough time |
+| 2 | A large project scope (creating both a website and android application) | High | Clearly define team roles to clarify what are the requirements for each team member |
+| 3 | Large variation in team skill levels | Low | Allocating tasks according to team member's experience and expertise |
+| 4 | | |
+
+
 
 ## Development
 
