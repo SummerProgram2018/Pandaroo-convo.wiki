@@ -2,10 +2,18 @@
 
 ### Prototype & Risk Status 
 
-###  [[SRS-Review-Summary]]
+In order to successfully develop a prototype within a restricted time period, a number of potential risks needed to be considered, to maximise the opportunity for the successful development of a product. A summary of these risks is provided in the table below.
 
-## Optional: SRS External Document: 
-[link](./se-proj03-srs-template.docx)
+Technical Risks
+
+|   | Risk | Severity | Response |
+|---|------|----------|----------|
+| 1 | Very short development time | High | To work on key features, with a focus to complete additional features if there is enough time |
+| 2 | A large project scope (creating both a website and android application) | High | Clearly define team roles to clarify what are the requirements for each team member |
+| 3 | Large variation in team skill levels | Low | Allocating tasks according to team member's experience and expertise |
+| 4 | Cultural differences within the team | Medium | Making sure that tasks are clearly defined and that concepts are applicable to both China and Australia |
+| 5 | Issues associated with developing a complex chat program in a short amount of time | Medium | Using a chat SDK to allow for a chat program to be completed in the time frame |
+| 6 | Difficulties in the integration of the website and android application | High | Using a Firebase database to store data. Completing the full integration of the website and android application at a later date |
 
 ## Introduction
 ### Goal
